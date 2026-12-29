@@ -1,0 +1,26 @@
+{
+  "Name": "No Corpse Rot",
+  "Author": "Alt",
+  "Description": "Prevents corpses and severed limbs from rotting or decaying by default. Use 'Corpse Rot Toggle' in Entities to toggle rotting ON/OFF with a notification. Damage, blood, fire, acid, death, and healing remain unchanged.",
+  "ModVersion": "1.1",
+  "GameVersion": "1.28",
+  "ThumbnailPath": "thumb.png",
+  "EntryPoint": "Mod.Mod",
+  "Tags": [
+    "Fun",
+    "Misc"
+  ],
+  "Scripts": [
+    "script.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "RequiredMods": [
+    {
+      "Name": "deSwitcher (C# mod loader)",
+      "Identifier": "deswitcher",
+      "WorkshopId": "3860961146"
+    }
+  ]
+}
