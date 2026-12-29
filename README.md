@@ -27,3 +27,8 @@ Prevents corpses and severed limbs from rotting or decaying by default in **Peop
 ## Notes
 - The toggle state resets to **ON (protected)** on every game launch by design.
 - Planned to be ported to **Lua** once official Lua modding is released by Studio Minus.
+
+## License & Copyright
+Copyright © 2026 **Alt** — All Rights Reserved.  
+Original repository: https://github.com/vlogger23/People-Playground-NoCorpseRot-Mod  
+Please do not re-upload, redistribute, or claim this mod or its assets as your own without permission. See [LICENSE](LICENSE).
