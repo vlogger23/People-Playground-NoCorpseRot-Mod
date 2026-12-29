@@ -14,7 +14,7 @@ Prevents corpses and severed limbs from rotting or decaying by default in **Peop
 
 ## Requirements
 - **People Playground 1.28**
-- **[deSwitcher (C# mod loader)](https://steamcommunity.com/sharedfiles/filedetails/?id=3860961146)** — Workshop ID: `3860961146`
+- **[deSwitcher (C# mod loader)](https://steamcommunity.com/sharedfiles/filedetails/?id=3860961146)** — Workshop ID: `3860961146` · Website: [deswitchstudio.com](https://deswitchstudio.com/)
 
 ## Installation
 1. Download or clone this repository.
