@@ -30,7 +30,7 @@ Prevents corpses and severed limbs from rotting or decaying by default in **Peop
 
 ## Contributors
 - **Alt** — Creator & Maintainer
-- **Antigravity** (Google DeepMind) — Coding & Debugging Assistant
+- **Antigravity** (Gemini Helium) — Coding & Debugging Assistant
 
 ## License & Copyright
 Copyright © 2026 **Alt** — All Rights Reserved.  
