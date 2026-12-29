@@ -1,3 +1,11 @@
+// ============================================================================
+//  No Corpse Rot (People Playground Mod) - v1.1
+//  Author: Alt
+//  Repository: https://github.com/vlogger23/People-Playground-NoCorpseRot-Mod
+//  Copyright (c) 2026 Alt. All Rights Reserved.
+//  Do NOT re-upload, redistribute, or claim as your own without permission.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using UnityEngine;
